@@ -128,62 +128,65 @@
   <a href="index.html" style="display:block;width:76px;margin:0 auto 0.9rem"><img src="assets/logo-coin.png" width="256" height="256" style="width:76px;height:76px;display:block" alt="DOLR coin logo — back to home"></a>
   <p class="eyebrow">Transparency dashboard</p>
   <h1>Every claim, verifiable on-chain</h1>
-  <p>This page lists everything the project discloses. Anything not listed here and on the verified social account should be treated as fake. Values marked “at launch” are published the moment the token is created.</p>
-  <p class="updated">Last updated: 2026-08-12 17:50 CEST · Status: <strong>LIVE</strong> — launched 2026-08-12 17:30 CEST on Pons V2</p>
+  <p>This page lists everything the project discloses. Anything not listed here and on the verified social account should be treated as fake.</p>
+  <p class="updated">Last updated: 2026-12-07 · Status: <strong>LIVE on Algorand</strong> — relaunched 2026-12-06 20:13 CET on Qwoop</p>
 </header>
 
 <main class="wrap">
 
   <section>
+    <h2>Relaunch notice — read this first</h2>
+    <p>The first $DOLR launch (2026-08-12, Pons V2 on Robinhood Chain) did not succeed. $DOLR has been <strong>relaunched on Algorand</strong> through the Qwoop launchpad. The Algorand asset below is now the only official $DOLR. The old Robinhood Chain token is no longer the project’s token; its details are kept at the bottom of this page for the record so nobody confuses the two.</p>
+  </section>
+
+  <section>
     <h2>Token</h2>
     <div class="tablewrap"><table>
       <tr><th scope="row">Name / ticker</th><td class="value">Doodle of Last Resort · $DOLR</td><td><span class="pill live">Published</span></td></tr>
-      <tr><th scope="row">Network</th><td class="value">Robinhood Chain</td><td><span class="pill live">Published</span></td></tr>
-      <tr><th scope="row">Token contract</th><td class="value"><code>0xBC72617D9A732B85a527aD1690E1a13Ac0CF1F87</code> · <a href="https://robinhoodchain.blockscout.com/token/0xBC72617D9A732B85a527aD1690E1a13Ac0CF1F87" style="color:inherit">Blockscout</a></td><td><span class="pill live">Live</span></td></tr>
-      <tr><th scope="row">Creation transaction</th><td class="value"><code>0xae5e0c6d2a156bf3c3c2a38cb804923ad4a3be63f6b234911baaa6107ed9e5a8</code> — 2026-08-12 17:30:24 CEST</td><td><span class="pill live">Live</span></td></tr>
-      <tr><th scope="row">Total supply</th><td class="value">1,000,000,000 — minted once by the Pons V2 deployer; fixed supply, no minting after creation</td><td><span class="pill live">Live</span></td></tr>
-      <tr><th scope="row">On the public curve</th><td class="value">885,980,807 (88.6%) — held by the Pons V2 curve contract <code>0xe6843c6c074C398F81d5812138705817f12E9CC0</code></td><td><span class="pill live">Verified on-chain</span></td></tr>
-      <tr><th scope="row">Team allocation</th><td class="value">114,019,193 (11.4%) — held in the disclosed team wallet, for community campaigns, building and operations. See the launch disclosure below for how this allocation came to exist.</td><td><span class="pill live">Disclosed</span></td></tr>
-      <tr><th scope="row">Launch platform</th><td class="value">Pons V2 — deployer <code>0x3711ceA4feaDE896C913C68F01Eda97Cb06D1A42</code> (<code>PonsV2LaunchDeployer</code>, verified source), launch entry <code>0xe33E9E479dF8802cb0866d5d05258bEc4cF62948</code> (<code>PonsV2LaunchAndBuy</code>)</td><td><span class="pill live">Verified 2026-08-12</span></td></tr>
+      <tr><th scope="row">Network</th><td class="value">Algorand (Algorand Standard Asset)</td><td><span class="pill live">Published</span></td></tr>
+      <tr><th scope="row">Asset ID</th><td class="value"><code>3803357142</code> · <a href="https://allo.info/asset/3803357142" style="color:inherit">Allo explorer</a> · <a href="https://qwoop.fun/t/3803357142" style="color:inherit">Qwoop page</a></td><td><span class="pill live">Live</span></td></tr>
+      <tr><th scope="row">Creation transaction</th><td class="value"><code>2CC3GG2GC5AVSA4WHL3BMV7DIPCK3I4A7QIMEJ24JSJZMXLLBSMQ</code> — round 67,638,482, 2026-12-06 20:13:36 CET (19:13:36 UTC)</td><td><span class="pill live">Verified on-chain</span></td></tr>
+      <tr><th scope="row">Total supply</th><td class="value">1,000,000,000 (6 decimals) — created once inside the Qwoop factory contract; fixed supply</td><td><span class="pill live">Verified on-chain</span></td></tr>
+      <tr><th scope="row">Asset admin keys</th><td class="value">Manager, reserve, freeze and clawback are all <strong>empty</strong> — nobody can mint, freeze, reconfigure or take tokens</td><td><span class="pill live">Verified on-chain</span></td></tr>
+      <tr><th scope="row">Launch platform</th><td class="value">Qwoop (<a href="https://qwoop.fun/docs" style="color:inherit">qwoop.fun</a>) — factory app <code>3802288143</code>, which holds the curve supply at <code>JDZGAZL644WP7MPSE3377YPFRSHKFTLOZF66KVHBCNFQE7NB4BV4AQCIW4</code> (the factory’s application address)</td><td><span class="pill live">Verified 2026-12-07</span></td></tr>
     </table></div>
   </section>
 
   <section>
-    <h2>Trading (Pons V2 bonding curve → Uniswap v4)</h2>
+    <h2>Trading (Qwoop bonding curve → Tinyman v2)</h2>
     <div class="tablewrap"><table>
-      <tr><th scope="row">Pair</th><td class="value">DOLR / ETH</td><td><span class="pill live">Live</span></td></tr>
-      <tr><th scope="row">Current venue</th><td class="value">Pons V2 public bonding curve — buys and sells settle against the curve contract from the user’s own wallet</td><td><span class="pill live">Live</span></td></tr>
-      <tr><th scope="row">Graduation</th><td class="value">When the curve is bought out, the launch graduates automatically into a full-range Uniswap v4 position that is <strong>locked permanently</strong> — no unlock exists for anyone, the team and Pons included. Graduation is a mechanical milestone, not a quality signal or endorsement.</td><td><span class="pill live">Published</span></td></tr>
-      <tr><th scope="row">Trading fee</th><td class="value">Fixed at launch by the Pons V2 contracts; shared between the protocol, the disclosed creator wallet and the platform buyback vault. Cannot be raised after launch. Charged on ETH, never on DOLR.</td><td><span class="pill live">Published</span></td></tr>
-      <tr><th scope="row">Pons V2 contracts</th><td class="value">Launch locker <code>0x267444D099b10fB5Ed7c3Cc7B7c767AdcA574952</code> · fee escrow <code>0xd3AFEB2a57f70eF218Aa82451c51B2fb0416Ac9e</code> · buyback vault <code>0x42df2a798f82289E177311362e8f5ccC45c1219c</code> (per docs.ponsfamily.com/v2)</td><td><span class="pill live">Published</span></td></tr>
+      <tr><th scope="row">Pair</th><td class="value">DOLR / ALGO</td><td><span class="pill live">Live</span></td></tr>
+      <tr><th scope="row">Current venue</th><td class="value">Qwoop public bonding curve at <a href="https://qwoop.fun/t/3803357142" style="color:inherit">qwoop.fun/t/3803357142</a> — buys and sells settle against the factory contract from the user’s own wallet (Pera or Lute)</td><td><span class="pill live">Live</span></td></tr>
+      <tr><th scope="row">Curve parameters</th><td class="value">Per Qwoop docs: starts at a 16,000 ALGO market cap and completes at 40,000 ALGO, after 71.43% of supply is sold</td><td><span class="pill live">Published</span></td></tr>
+      <tr><th scope="row">Graduation</th><td class="value">Per Qwoop docs: when the curve completes, the token moves to a Tinyman v2 pool at the curve’s final price. LP tokens stay in the contract forever — liquidity can never be pulled, by the team or anyone else. Leftover curve tokens (~8.16%) go to Qwoop’s BurnVault. Graduation is a mechanical milestone, not a quality signal or endorsement.</td><td><span class="pill live">Published</span></td></tr>
+      <tr><th scope="row">Trading fee</th><td class="value">1% on every curve buy and sell: 60% to the creator, 30% to Qwoop’s platform buyback, 10% to DOLR’s own liquidity fund (added to the Tinyman pool at graduation). Set by the Qwoop contracts; the creator cannot change it.</td><td><span class="pill live">Published</span></td></tr>
     </table></div>
-    <p class="note">The token has no transfer tax. The project does not promise buybacks, burns, price support or holder fee distributions; the Pons buyback vault is a platform mechanism, not a project promise. Trading mechanics are determined by the Pons V2 and Uniswap contracts, not by project statements.</p>
+    <p class="note">The token has no transfer tax. The project does not promise buybacks, burns, price support or holder fee distributions; Qwoop’s buyback and BurnVault are platform mechanisms, not project promises. Trading mechanics are determined by the Qwoop and Tinyman contracts, not by project statements.</p>
   </section>
 
   <section>
-    <h2>Launch disclosure — what happened, including what went wrong</h2>
-    <p>This project promised to disclose deviations, so here is the launch, unvarnished:</p>
+    <h2>Relaunch disclosure — creator buy</h2>
     <div class="tablewrap"><table>
-      <tr><th scope="row">The plan</th><td class="value">Published before launch: creator buys nothing at creation; any team purchase announced before execution.</td><td><span class="pill live">On record</span></td></tr>
-      <tr><th scope="row">What happened</th><td class="value">The creation transaction (17:30:24 CEST) went through Pons V2’s launch-and-buy flow and included a <strong>0.4905 ETH creator purchase of 224M DOLR (22.4%)</strong> — a deviation from the published zero-buy plan, caught in our own pre-announcement verification.</td><td><span class="pill live">On-chain</span></td></tr>
-      <tr><th scope="row">Correction</th><td class="value">At 17:38 CEST — before the contract address was announced anywhere — half was sold back to the curve. The remaining <strong>114,019,193 DOLR (11.4%)</strong> is kept as the team allocation, disclosed here, for community campaigns, building and operations.</td><td><span class="pill live">On-chain</span></td></tr>
-      <tr><th scope="row">Going forward</th><td class="value">Any team buy or sell is announced on the official channels <em>before</em> execution, from the disclosed wallet only. No exceptions.</td><td><span class="pill live">Policy</span></td></tr>
+      <tr><th scope="row">Creator first buy</th><td class="value">The creation transaction included a <strong>100 ALGO creator buy of 6,149,450 DOLR (0.61% of supply)</strong> (99 ALGO to the curve, 1 ALGO fee).</td><td><span class="pill live">On-chain</span></td></tr>
+      <tr><th scope="row">Lock</th><td class="value">Per Qwoop’s rules, the creator’s first buy is held by the contract and unlocks only at graduation, at the same moment holders can claim. Until then, the team cannot sell it.</td><td><span class="pill live">Published</span></td></tr>
+      <tr><th scope="row">Other allocations</th><td class="value">None. No presale, no whitelist, no other team tokens. Everything else is on the public curve.</td><td><span class="pill live">Verified on-chain</span></td></tr>
+      <tr><th scope="row">Going forward</th><td class="value">Any further team buy or sell is announced on the official channels <em>before</em> execution, from the disclosed wallet only.</td><td><span class="pill live">Policy</span></td></tr>
     </table></div>
   </section>
 
   <section>
     <h2>Wallets</h2>
     <div class="tablewrap"><table>
-      <tr><th scope="row">Team / creator wallet</th><td class="value"><code>0x05eFF1117Fd23973BE375D5296F3b851541C3501</code> — the only team wallet: holds the 11.4% allocation and receives the creator fee share. <a href="https://robinhoodchain.blockscout.com/address/0x05eFF1117Fd23973BE375D5296F3b851541C3501" style="color:inherit">View on Blockscout</a></td><td><span class="pill live">Disclosed</span></td></tr>
+      <tr><th scope="row">Team / creator wallet</th><td class="value"><code>RDN6FMJKO7DBSPYISXDNHPLPJCRATBO5P6N26255DMGCEH6K7SXYOW2FPI</code> — the only team wallet on Algorand: made the launch and receives the creator fee share. <a href="https://allo.info/account/RDN6FMJKO7DBSPYISXDNHPLPJCRATBO5P6N26255DMGCEH6K7SXYOW2FPI" style="color:inherit">View on Allo</a></td><td><span class="pill live">Disclosed</span></td></tr>
       <tr><th scope="row">Creator fee income</th><td class="value">Used for design, hosting, moderation, taxes and contingency — never for price support. All claims visible on-chain at the wallet above.</td><td><span class="pill live">Policy published</span></td></tr>
-      <tr><th scope="row">Monthly summary</th><td class="value">Published monthly on this page</td><td><span class="pill live">Starts 2026-09</span></td></tr>
+      <tr><th scope="row">Monthly summary</th><td class="value">Published monthly on this page</td><td><span class="pill live">Restarts 2027-01</span></td></tr>
     </table></div>
   </section>
 
   <section>
     <h2>Administrative powers &amp; conduct</h2>
     <div class="tablewrap"><table>
-      <tr><th scope="row">Known admin powers</th><td class="value">None in the token contract — no owner, no minting, no pause, no blacklist, no proxy. Verifiable in the published source.</td><td><span class="pill launch">At launch</span></td></tr>
+      <tr><th scope="row">Known admin powers</th><td class="value">None. The asset has no manager, freeze or clawback key, and per Qwoop docs the creator has no pause, no fee change and no access to the liquidity. Verifiable on any Algorand explorer.</td><td><span class="pill live">Verified on-chain</span></td></tr>
       <tr><th scope="row">Paid promoters</th><td class="value">None. Any future paid promotion is listed here before it runs.</td><td><span class="pill live">Register open</span></td></tr>
       <tr><th scope="row">Donation commitments</th><td class="value">None. No charity claim is made unless a documented, verifiable arrangement is published here.</td><td><span class="pill live">Published</span></td></tr>
     </table></div>
@@ -196,7 +199,16 @@
       <tr><th scope="row">X (Twitter)</th><td class="value"><a href="https://x.com/dolrdog" style="color:inherit"><code>@dolrdog</code></a> — the only official X account</td><td><span class="pill live">Published</span></td></tr>
       <tr><th scope="row">Telegram</th><td class="value"><a href="https://t.me/montydoodle" style="color:inherit"><code>t.me/montydoodle</code></a> — the only official channel</td><td><span class="pill live">Published</span></td></tr>
     </table></div>
-    <p class="note">The contract address is only ever published on this website and the verified X account, simultaneously. Administrators never send unsolicited direct messages, never ask for seed phrases and never offer presale links.</p>
+    <p class="note">The asset ID is only ever published on this website and the verified X account, simultaneously. Administrators never send unsolicited direct messages, never ask for seed phrases and never offer presale links.</p>
+  </section>
+
+  <section>
+    <h2>Previous launch (Robinhood Chain) — historical record</h2>
+    <p>The first launch, on 2026-08-12 via Pons V2 on Robinhood Chain, did not succeed. That token is <strong>not</strong> the current $DOLR. Do not buy it as $DOLR. Kept here for the record:</p>
+    <div class="tablewrap"><table>
+      <tr><th scope="row">Old token contract</th><td class="value"><code>0xBC72617D9A732B85a527aD1690E1a13Ac0CF1F87</code> (Robinhood Chain)</td><td><span class="pill">Superseded</span></td></tr>
+      <tr><th scope="row">Old team wallet</th><td class="value"><code>0x05eFF1117Fd23973BE375D5296F3b851541C3501</code> — held a disclosed 11.4% allocation that came from an unplanned creator buy in the launch transaction, half sold back before the address was announced</td><td><span class="pill">Superseded</span></td></tr>
+    </table></div>
   </section>
 
 </main>
